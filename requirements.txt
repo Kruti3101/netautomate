@@ -1,0 +1,13 @@
+# Core (no external dependencies needed for basic operation)
+# Install these for real device connectivity:
+
+# SSH-based config retrieval
+netmiko>=4.0.0
+napalm>=4.0.0
+
+# SNMP polling
+pysnmp>=4.4.12
+
+# Ansible (for playbook execution)
+ansible>=8.0.0
+ansible-pylibssh>=1.0.0

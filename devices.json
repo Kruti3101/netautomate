@@ -1,0 +1,26 @@
+[
+  {
+    "hostname": "core-rtr-01",
+    "ip": "192.168.1.1",
+    "vendor": "cisco",
+    "os": "ios-xe",
+    "snmp_community": "public",
+    "role": "core_router"
+  },
+  {
+    "hostname": "edge-rtr-02",
+    "ip": "192.168.1.2",
+    "vendor": "juniper",
+    "os": "junos",
+    "snmp_community": "public",
+    "role": "edge_router"
+  },
+  {
+    "hostname": "dist-sw-01",
+    "ip": "192.168.1.10",
+    "vendor": "cisco",
+    "os": "ios",
+    "snmp_community": "public",
+    "role": "distribution_switch"
+  }
+]
